@@ -1,0 +1,25 @@
+# Dataset
+/imdb/
+
+# Template
+/transformer.ipynb
+/transformer_imdb_full.ipynb
+
+# Weights
+*.weights.h5
+
+# Python и Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Environment
+.venv/
+venv/
+
+# MacOS
+.DS_Store
+
+# Summary
+/Summary.md
+/Transformer.docx
